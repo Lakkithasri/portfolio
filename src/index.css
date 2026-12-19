@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #F8F6F2;
+  --color-paper-muted: #EFECE5;
+  --color-paper-deep: #E5E0D6;
+  --color-crimson: #8B1E24;
+  --color-crimson-dark: #6E161B;
+  --color-crimson-light: #A92830;
+  --color-ink: #1A1A1A;
+  --color-ink-muted: #4E4A46;
+  --color-ink-soft: #75706A;
+  --color-rule: rgba(26, 26, 26, 0.14);
+
+  --font-display: "Anton", "Impact", "Arial Narrow", sans-serif;
+  --font-heading: "Space Grotesk", "Inter", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #F8F6F2;
+    color: #1A1A1A;
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid #8B1E24;
+    outline-offset: 3px;
+  }
+}
+
+/* Tactile warm-paper fiber grain overlay */
+.paper-grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
+
+/* Subtle crimson canvas stipple for the Selected Projects section */
+.crimson-grain {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'%3E%3Cfilter id='c'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23c)' opacity='0.075'/%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
+
+/* Architectural editorial grid background for the Hero portrait slot */
+.editorial-draft-grid {
+  background-image:
+    linear-gradient(to right, rgba(26, 26, 26, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 26, 26, 0.055) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Responsive display sizing matching bold poster typography */
+.hero-wordmark {
+  font-family: var(--font-display);
+  font-size: clamp(4.1rem, 14.2vw, 12.5rem);
+  line-height: 0.88;
+  letter-spacing: -0.015em;
+}
+
+.section-display {
+  font-family: var(--font-display);
+  font-size: clamp(2.8rem, 7.6vw, 6.25rem);
+  line-height: 0.92;
+  letter-spacing: -0.01em;
+}

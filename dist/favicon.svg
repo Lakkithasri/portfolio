@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="4" fill="#8B1E24" />
+  <text
+    x="50%"
+    y="54%"
+    dominant-baseline="middle"
+    text-anchor="middle"
+    font-family="Arial Narrow, Impact, sans-serif"
+    font-weight="900"
+    font-size="30"
+    letter-spacing="1"
+    fill="#F8F6F2"
+  >
+    LS
+  </text>
+</svg>
